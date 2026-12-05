@@ -1,0 +1,41 @@
+Dec  5 08:55:00 web01 sshd[1001]: Accepted publickey for alice from 10.0.0.15 port 51022 ssh2: ED25519 SHA256:abc
+Dec  5 08:57:00 web01 sudo:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  5 08:58:00 web01 sshd[1010]: Failed password for bob from 10.0.0.22 port 50100 ssh2
+Dec  5 08:58:08 web01 sshd[1010]: Accepted password for bob from 10.0.0.22 port 50100 ssh2
+Dec  5 09:10:00 web01 sshd[2000]: Invalid user admin from 45.155.205.233 port 40000
+Dec  5 09:10:01 web01 sshd[2000]: Failed password for invalid user admin from 45.155.205.233 port 40000 ssh2
+Dec  5 09:10:07 web01 sshd[2001]: Invalid user test from 45.155.205.233 port 40001
+Dec  5 09:10:08 web01 sshd[2001]: Failed password for invalid user test from 45.155.205.233 port 40001 ssh2
+Dec  5 09:10:14 web01 sshd[2002]: Invalid user oracle from 45.155.205.233 port 40002
+Dec  5 09:10:15 web01 sshd[2002]: Failed password for invalid user oracle from 45.155.205.233 port 40002 ssh2
+Dec  5 09:10:21 web01 sshd[2003]: Invalid user ubuntu from 45.155.205.233 port 40003
+Dec  5 09:10:22 web01 sshd[2003]: Failed password for invalid user ubuntu from 45.155.205.233 port 40003 ssh2
+Dec  5 09:10:28 web01 sshd[2004]: Invalid user postgres from 45.155.205.233 port 40004
+Dec  5 09:10:29 web01 sshd[2004]: Failed password for invalid user postgres from 45.155.205.233 port 40004 ssh2
+Dec  5 09:10:35 web01 sshd[2005]: Invalid user git from 45.155.205.233 port 40005
+Dec  5 09:10:36 web01 sshd[2005]: Failed password for invalid user git from 45.155.205.233 port 40005 ssh2
+Dec  5 09:10:42 web01 sshd[2006]: Invalid user deploy from 45.155.205.233 port 40006
+Dec  5 09:10:43 web01 sshd[2006]: Failed password for invalid user deploy from 45.155.205.233 port 40006 ssh2
+Dec  5 09:30:00 web01 sshd[3000]: Failed password for root from 185.220.101.47 port 52000 ssh2
+Dec  5 09:30:04 web01 sshd[3001]: Failed password for root from 185.220.101.47 port 52001 ssh2
+Dec  5 09:30:08 web01 sshd[3002]: Failed password for root from 185.220.101.47 port 52002 ssh2
+Dec  5 09:30:12 web01 sshd[3003]: Failed password for root from 185.220.101.47 port 52003 ssh2
+Dec  5 09:30:16 web01 sshd[3004]: Failed password for root from 185.220.101.47 port 52004 ssh2
+Dec  5 09:30:20 web01 sshd[3005]: Failed password for root from 185.220.101.47 port 52005 ssh2
+Dec  5 09:30:24 web01 sshd[3006]: Failed password for root from 185.220.101.47 port 52006 ssh2
+Dec  5 09:30:28 web01 sshd[3007]: Failed password for root from 185.220.101.47 port 52007 ssh2
+Dec  5 09:30:32 web01 sshd[3008]: Failed password for root from 185.220.101.47 port 52008 ssh2
+Dec  5 09:30:36 web01 sshd[3009]: Failed password for root from 185.220.101.47 port 52009 ssh2
+Dec  5 09:30:40 web01 sshd[3010]: Failed password for root from 185.220.101.47 port 52010 ssh2
+Dec  5 09:30:44 web01 sshd[3011]: Failed password for root from 185.220.101.47 port 52011 ssh2
+Dec  5 09:30:48 web01 sshd[3012]: Failed password for root from 185.220.101.47 port 52012 ssh2
+Dec  5 09:30:52 web01 sshd[3013]: Failed password for root from 185.220.101.47 port 52013 ssh2
+Dec  5 09:31:10 web01 sshd[3100]: Accepted password for root from 185.220.101.47 port 52100 ssh2
+Dec  5 09:32:10 web01 useradd[3200]: new group: name=sysupdate, GID=1005
+Dec  5 09:32:11 web01 useradd[3200]: new user: name=sysupdate, UID=1005, GID=1005, home=/home/sysupdate, shell=/bin/bash, from=/dev/pts/1
+Dec  5 09:32:15 web01 usermod[3210]: add 'sysupdate' to group 'sudo'
+Dec  5 09:32:16 web01 usermod[3210]: add 'sysupdate' to shadow group 'sudo'
+Dec  5 11:05:00 web01 sudo: pam_unix(sudo:auth): authentication failure; logname=carol uid=1003 euid=0 tty=/dev/pts/2 ruser=carol rhost=  user=carol
+Dec  5 11:05:09 web01 sudo:    carol : 3 incorrect password attempts ; TTY=pts/2 ; PWD=/home/carol ; USER=root ; COMMAND=/bin/cat /etc/shadow
+Dec  5 11:25:00 web01 sudo:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/bin/bash
+Dec  5 11:26:00 web01 CRON[4000]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
