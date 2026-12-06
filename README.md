@@ -3,7 +3,7 @@
 **Linux auth log threat detection for SOC analysts — SSH brute force, password spraying, account compromise and privilege escalation, mapped to MITRE ATT&CK.**
 
 ![CI](https://github.com/Abdulrhman-rehaili/log-sentinel/actions/workflows/ci.yml/badge.svg)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
 
 `log-sentinel` parses `/var/log/auth.log` (Debian/Ubuntu) or `/var/log/secure` (RHEL) and runs **stateful, time-windowed detections** the same way a SIEM correlation rule does. It outputs a readable table, **JSON Lines for SIEM ingestion** (Splunk / Elastic / Wazuh), or a Markdown incident report.
@@ -29,7 +29,7 @@ cd log-sentinel
 python3 -m log_sentinel samples/auth.log --year 2026
 ```
 
-No dependencies — standard library only (Python 3.9+).
+No dependencies — standard library only (Python 3.10+).
 
 ```
 TIME                 SEVERITY  MITRE          RULE                           SUMMARY
